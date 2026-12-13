@@ -1,7 +1,7 @@
 #!/bin/sh
 # The report-problem skill: what it may run without asking, and the maps it loads from the
 # user's Claude folder. Run with
-# `devbox run -- task test`.
+# `devbox run -- task test:unit`.
 
 root=$(cd "$(dirname "$0")/.." && pwd)
 skill=$root/skills/ianf-report-problem/SKILL.md
